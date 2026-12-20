@@ -1,153 +1,78 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F172A,50:164E63,100:0D9488&amp;height=220&amp;section=header&amp;text=Omar%20Mohamed&amp;fontSize=52&amp;fontColor=FFFFFF&amp;animation=fadeIn&amp;fontAlignY=36&amp;desc=DESIGN%20%20.%20%20BUILD%20%20.%20%20REFINE&amp;descSize=16&amp;descAlignY=58" alt="Omar Mohamed — Design. Build. Refine." width="100%" />
-  <h3>Full-Stack Developer · MERN &amp; Next.js</h3>
+# Omar Mohamed
 
-  <p>
-    <a href="https://www.omarombark.me/">
-      <img src="https://capsule-render.vercel.app/api?type=transparent&amp;height=60&amp;text=React%20%20.%20%20Next.js%20%20.%20%20Node.js&amp;fontSize=26&amp;fontColor=14B8A6&amp;animation=twinkling" alt="Animated specialty line: React, Next.js, and Node.js" width="100%" />
-    </a>
-  </p>
+**Computer Science student & full-stack developer based in Egypt**
 
-  <p>I turn ideas into web products — with thoughtful interfaces, purposeful motion,<br />and the backend systems that make them work.</p>
+I build web apps in Arabic and English with React, Next.js and Node.js. I especially enjoy the details that change when a screen switches direction, from the way a menu opens to how an invoice reads on a phone.
 
-  <p>
-    <a href="https://www.omarombark.me/"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Visit my portfolio" /></a>
-    <a href="https://www.linkedin.com/in/omar-mohamed-454915298"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Connect on LinkedIn" /></a>
-    <a href="mailto:omar.m.ombark@gmail.com"><img src="https://img.shields.io/badge/Email-334155?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Send me an email" /></a>
-    <a href="https://res.cloudinary.com/drgpdhauw/image/upload/v1788189826/portfolio_assets/mycv-1788189825418-omar_mohamedcv.pdf"><img src="https://img.shields.io/badge/Resume-0F766E?style=for-the-badge&amp;logo=readme&amp;logoColor=white" alt="Read my resume" /></a>
-  </p>
+[Portfolio](https://www.omarombark.me/) · [Email me](mailto:omar.m.ombark@gmail.com)
 
-  <p><a href="#selected-work">Selected work</a> · <a href="#technical-toolkit">Technical toolkit</a> · <a href="#lets-connect">Let's connect</a></p>
-</div>
-
----
-
-## 👨‍💻 A little about me
-
-I'm a full-stack developer based in Egypt, working across **React, Next.js, TypeScript, Node.js, Express, and MongoDB**. I enjoy taking a product from its first screen through its data model, API, and deployment.
-
-**UI design and animation are the parts of frontend development I enjoy most.** I like refining layouts, interactions, and the small details that make an interface feel natural. That same attention carries into my backend work: clear boundaries, input validation, and permissions that match how the product is used.
-
-- **Product development:** dashboards, learning platforms, content management systems, and business workflows.
-- **Interface craft:** responsive layouts, Framer Motion, reusable components, and light/dark themes.
-- **Bilingual experiences:** Arabic/English interfaces with RTL/LTR layouts and localization.
-- **Backend engineering:** REST APIs, authentication, role-based access, payment integrations, and media handling.
-- **Continuous learning:** C++ problem-solving, data structures, algorithms, and software architecture.
-
-<a id="selected-work"></a>
-
-## 🚀 Selected work
-
-<details>
-<summary><strong>👀 Take a look inside the products</strong></summary>
-
-| Lancelio · Freelance workspace | E-Learning · Student experience |
-| :---: | :---: |
-| [![Lancelio workspace](https://raw.githubusercontent.com/omarmohamed-909/Lancelio/main/docs/media/workspace-en-dark.png)](https://github.com/omarmohamed-909/Lancelio) | [![E-Learning homepage](https://raw.githubusercontent.com/omarmohamed-909/LMS-Project/main/hero-section.png)](https://github.com/omarmohamed-909/LMS-Project) |
-
-</details>
-
-### Lancelio · Freelance workspace
-
-A bilingual workspace that connects **clients, proposals, projects, tasks, invoices, and recorded payments** in one workflow.
-
-- Arabic/English UI, RTL/LTR layouts, light/dark themes, and reduced-motion support.
-- Client portals, proposal acceptance, task boards, and invoice/payment tracking.
-- A scoped work assistant with optional Gemini/OpenAI integration.
-- Modular API architecture, workspace isolation, and automated browser checks.
-
-**Next.js · TypeScript · React · Express · MongoDB · Playwright**
-
-[Explore the repository](https://github.com/omarmohamed-909/Lancelio) · [Architecture](https://github.com/omarmohamed-909/Lancelio/blob/main/docs/ARCHITECTURE.md)
-
-<sub>Core workflows implemented; hosted launch preparation is in progress.</sub>
-
-### QNU · University Resource Planner
-
-A university management platform for **administrators, faculty, and students**, combining scheduling, room management, and attendance.
-
-- Genetic-algorithm timetable generation and QR-based attendance.
-- Role-specific dashboards, course enrollment, and schedule swap requests.
-- Arabic/English localization and live notifications with Socket.IO.
-- JWT/refresh-token authentication, Google OAuth, and attendance exports.
-
-**React · Vite · Node.js · Express · MongoDB · Socket.IO · i18next**
-
-[Explore the repository](https://github.com/omarmohamed-909/university-resource-planner)
-
-### E-Learning Platform · LMS
-
-A learning platform with dedicated student and instructor experiences, connecting **course delivery, learner progress, and course purchases**.
-
-- Instructor dashboards with revenue and sales analytics.
-- Video lessons, quizzes, comments, and course progress tracking.
-- Stripe payments, authenticated access, and media uploads.
-- Responsive interfaces with light/dark appearance.
-
-**React · Tailwind CSS · Node.js · Express · MongoDB · Stripe · Cloudinary**
-
-[View demo](https://e-learning-omar.vercel.app/) · [Explore the repository](https://github.com/omarmohamed-909/LMS-Project)
-
-### Dynamic Portfolio & CMS
-
-My portfolio doubles as a content management platform: **projects, blog posts, skills, and site content** can be managed through an admin dashboard.
-
-- Public portfolio and dashboard connected to the same API.
-- Role-based editing, rich-text content, and media management.
-- Contact messages and email delivery through Resend.
-- React interfaces with Framer Motion and reusable UI components.
-
-**React · Tailwind CSS · Framer Motion · Express · MongoDB · Cloudinary · Resend**
-
-[Visit portfolio](https://www.omarombark.me/) · [Explore the repository](https://github.com/omarmohamed-909/Portfolio)
-
-**More work:** [StudentHub](https://studenthubeg.website/) · [Math Academy](https://mr-math-academy.vercel.app/) · [Al-Omda Restaurant](https://github.com/omarmohamed-909/AL-Omda-Restaurant)
-
-<a id="technical-toolkit"></a>
-
-## 🛠️ Technical toolkit
+## Selected work
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind,nodejs,express,mongodb,git&amp;perline=9" alt="JavaScript, TypeScript, React, Next.js, Tailwind CSS, Node.js, Express, MongoDB, and Git" />
+  <a href="https://www.lancelio.tech/"><img src="https://raw.githubusercontent.com/omarmohamed-909/Lancelio/main/docs/media/workspace-en-dark.png" width="18%" alt="Open Lancelio — freelance workspace in English" /></a>
+  &nbsp;&nbsp;
+  <a href="https://chaos-room-omar-909.vercel.app/"><img src="https://raw.githubusercontent.com/omarmohamed-909/ChessRoom/main/docs/previews/skyfall-home-6c24970c.png" width="44%" alt="Play CHAOS ROOM — Arabic home screen and Skyfall arena" /></a>
 </p>
 
-| Area | Technologies & practices |
-| :--- | :--- |
-| **Frontend** | HTML5, CSS3, JavaScript, TypeScript, React, Next.js, Vite |
-| **UI & interaction** | Tailwind CSS, Framer Motion, Radix UI, shadcn/ui, responsive design |
-| **State & forms** | Zustand, React Hook Form, Zod |
-| **Backend & data** | Node.js, Express, MongoDB, Mongoose, REST APIs, Socket.IO |
-| **Authentication & integrations** | JWT, role-based access, Google OAuth, Stripe, Cloudinary, Resend |
-| **Quality & delivery** | Git, GitHub, Postman, Vitest, Testing Library, Playwright, GitHub Actions, Docker, Vercel |
-| **Localization** | i18next, Arabic/English, RTL/LTR layouts |
+### `01` [Lancelio](https://www.lancelio.tech/) · A workspace for freelancers
 
-## ✨ How I approach the work
+<p>
+  <img height="34" align="middle" src="https://skillicons.dev/icons?i=ts,nextjs,express,mongodb&amp;theme=dark" alt="TypeScript, Next.js, Express, MongoDB" /> &nbsp; <img height="20" align="middle" src="https://img.shields.io/badge/Zod-32568E?style=flat-square&amp;logo=zod&amp;logoColor=white" alt="Zod" />
+</p>
 
-- **Start with the user journey.** Connect the interface, permissions, and data around an actual task.
-- **Care about the details.** Make layouts, feedback states, keyboard interactions, and motion part of the experience.
-- **Build for the next change.** Keep components reusable and separate business rules from delivery and storage.
-- **Keep improving.** Use testing, feedback, and iteration to refine both the product and the code.
+When a client accepts a proposal, Lancelio turns it into a project. Freelancers can share tasks, issue invoices and record partial payments. I tested what happens when two identical requests arrive at the same time. The system should issue one invoice with one number.
 
-<details>
-  <summary><strong>GitHub activity</strong></summary>
-  <br />
-  <p align="center">
-    <a href="https://github.com/omarmohamed-909?tab=repositories">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=omarmohamed-909&amp;theme=github_dark" alt="Omar Mohamed's GitHub contribution activity" width="100%" />
-    </a>
-  </p>
-</details>
+[Source](https://github.com/omarmohamed-909/Lancelio) · [الدليل بالعربية](https://github.com/omarmohamed-909/Lancelio/blob/main/docs/README.ar.md) · [Invoice integration tests](https://github.com/omarmohamed-909/Lancelio/blob/main/apps/api/tests/invoices.integration.test.ts)
 
----
+### `02` [CHAOS ROOM](https://chaos-room-omar-909.vercel.app/) · أوضة الفوضى
 
-<div align="center">
-  <h2 id="lets-connect">Let's connect</h2>
-  <p>Have a product idea or a development opportunity? I'd be happy to talk.</p>
-  <p><a href="https://www.omarombark.me/">Portfolio</a> · <a href="https://www.linkedin.com/in/omar-mohamed-454915298">LinkedIn</a> · <a href="mailto:omar.m.ombark@gmail.com">Email</a></p>
-  <sub>Thoughtful interfaces. Practical engineering. Room to keep learning.</sub>
-</div>
+<p>
+  <img height="34" align="middle" src="https://skillicons.dev/icons?i=ts,nextjs,tailwind,nodejs&amp;theme=dark" alt="TypeScript, Next.js, Tailwind CSS, Node.js" /> &nbsp; <img height="20" align="middle" src="https://img.shields.io/badge/Socket.IO-101116?style=flat-square&amp;logo=socketdotio&amp;logoColor=white" alt="Socket.IO" />
+  <img height="20" align="middle" src="https://img.shields.io/badge/Three.js-374151?style=flat-square&amp;logo=threedotjs&amp;logoColor=white" alt="Three.js" />
+  <img height="20" align="middle" src="https://img.shields.io/badge/Phaser-7345A8?style=flat-square" alt="Phaser" />
+</p>
+
+In this browser game for 2–6 players, you vote on the next rule by moving your character. The server decides the outcome. If a player misses a round transition, the next **Socket.IO** update brings them back in sync.
+
+[Source](https://github.com/omarmohamed-909/ChessRoom) · [How the game stays in sync](https://github.com/omarmohamed-909/ChessRoom/blob/main/docs/PROTOCOL.md)
+
+### `03` [QNU](https://github.com/omarmohamed-909/university-resource-planner) · University scheduling
+
+<p>
+  <img height="34" align="middle" src="https://skillicons.dev/icons?i=js,react,vite,mongodb&amp;theme=dark" alt="JavaScript, React, Vite, MongoDB" /> &nbsp; <img height="20" align="middle" src="https://img.shields.io/badge/Zustand-624535?style=flat-square" alt="Zustand" />
+  <img height="20" align="middle" src="https://img.shields.io/badge/i18next-08796E?style=flat-square&amp;logo=i18next&amp;logoColor=white" alt="i18next" />
+  <img height="20" align="middle" src="https://img.shields.io/badge/Google%20OAuth-2364C4?style=flat-square&amp;logo=google&amp;logoColor=white" alt="Google OAuth" />
+</p>
+
+What happens when two classes need the same room? I used a genetic algorithm to score possible timetables, penalizing room clashes, double-booked instructors and rooms that are too small.
+
+[Scheduler](https://github.com/omarmohamed-909/university-resource-planner/blob/main/server/domain/services/GeneticScheduler.js) · [Conflict detection tests](https://github.com/omarmohamed-909/university-resource-planner/blob/main/server/tests/conflictDetectionService.test.js)
+
+## More projects
+
+**[Portfolio & CMS](https://github.com/omarmohamed-909/Portfolio)** · I publish projects and articles from a React dashboard without redeploying my site.
+
+![Framer Motion](https://img.shields.io/badge/Framer%20Motion-3949BC?style=flat-square&logo=framer&logoColor=white) ![Cloudinary](https://img.shields.io/badge/Cloudinary-2255BB?style=flat-square&logo=cloudinary&logoColor=white) ![Resend](https://img.shields.io/badge/Resend-13161E?style=flat-square&logo=resend&logoColor=white)
+
+**[E-learning platform](https://github.com/omarmohamed-909/LMS-Project)** · Students track lesson progress and discuss lectures. Instructors manage courses and review sales.
+
+![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-191F29?style=flat-square&logo=shadcnui&logoColor=white) ![Stripe](https://img.shields.io/badge/Stripe-574BD3?style=flat-square&logo=stripe&logoColor=white)
+
+## Computer science & tools
+
+I practice data structures and algorithms in **C++**. In QNU, I put those ideas to work by writing a timetable scheduler in JavaScript.
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F172A,50:164E63,100:0D9488&amp;height=140&amp;section=footer&amp;text=Let%27s%20build%20something%20useful.&amp;fontSize=24&amp;fontColor=FFFFFF&amp;fontAlignY=75&amp;animation=twinkling" alt="Let's build something useful — animated closing banner" width="100%" />
+  <strong>Programming &amp; environment</strong><br />
+  <img height="42" align="middle" src="https://skillicons.dev/icons?i=c,cpp,linux,bash,vscode&amp;theme=dark" alt="C, C++, Linux, Bash, VS Code" />
 </p>
 
+<p align="center">
+  <strong>Version control &amp; packages</strong><br />
+  <img height="42" align="middle" src="https://skillicons.dev/icons?i=git,github,gitlab,npm,pnpm&amp;theme=dark" alt="Git, GitHub, GitLab, npm, pnpm" />
+</p>
+
+<p align="center">
+  <strong>Testing &amp; deployment</strong><br />
+  <img height="42" align="middle" src="https://skillicons.dev/icons?i=postman,vitest,githubactions,docker,vercel&amp;theme=dark" alt="Postman, Vitest, GitHub Actions, Docker, Vercel" />
+</p>
