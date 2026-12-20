@@ -1,30 +1,36 @@
-# Omar Mohamed
+<img src="./assets/omar.png" width="100%" alt="Omar Mohamed · Full-stack developer and Computer Science student in Egypt" />
 
-**Computer Science student & full-stack developer based in Egypt**
+<p align="center">
+  <a href="https://www.omarombark.me/"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
+  <a href="mailto:omar.m.ombark@gmail.com"><strong>Email me</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/omarmohamed-909?tab=repositories"><strong>Repositories</strong></a>
+</p>
 
-I build web apps in Arabic and English with React, Next.js and Node.js. I especially enjoy the details that change when a screen switches direction, from the way a menu opens to how an invoice reads on a phone.
-
-[Portfolio](https://www.omarombark.me/) · [Email me](mailto:omar.m.ombark@gmail.com)
+I build web apps in **Arabic and English** with React, Next.js and Node.js. I care about how a button feels when you press it and what the server does if you press it twice.
 
 ## Selected work
 
 <p align="center">
-  <a href="https://www.lancelio.tech/"><img src="https://raw.githubusercontent.com/omarmohamed-909/Lancelio/main/docs/media/workspace-en-dark.png" width="18%" alt="Open Lancelio — freelance workspace in English" /></a>
-  &nbsp;&nbsp;
-  <a href="https://chaos-room-omar-909.vercel.app/"><img src="https://raw.githubusercontent.com/omarmohamed-909/ChessRoom/main/docs/previews/skyfall-home-6c24970c.png" width="44%" alt="Play CHAOS ROOM — Arabic home screen and Skyfall arena" /></a>
+  <a href="https://www.lancelio.tech/"><img src="./assets/lancelio.png" width="49%" alt="Open Lancelio, a bilingual workspace for freelancers" /></a>
+  <a href="https://chaos-room-omar-909.vercel.app/"><img src="./assets/chaos.png" width="49%" alt="Play CHAOS ROOM, a multiplayer browser game" /></a>
 </p>
 
-### `01` [Lancelio](https://www.lancelio.tech/) · A workspace for freelancers
+**[Lancelio](https://github.com/omarmohamed-909/Lancelio)** · A freelancer turns an accepted proposal into a project and invoices the client. I [tested what happens](https://github.com/omarmohamed-909/Lancelio/blob/main/apps/api/tests/invoices.integration.test.ts) when two identical requests arrive together. They should produce one invoice.
+
+**[CHAOS ROOM](https://github.com/omarmohamed-909/ChessRoom)** · In this game for 2–6 players, you vote by moving your character. If you miss a round change, the [next game update](https://github.com/omarmohamed-909/ChessRoom/blob/main/docs/PROTOCOL.md) brings you back in sync.
+
+**[QNU](https://github.com/omarmohamed-909/university-resource-planner)** · My [timetable scheduler](https://github.com/omarmohamed-909/university-resource-planner/blob/main/server/domain/services/GeneticScheduler.js) uses a genetic algorithm to weigh classroom capacity, room clashes and instructor availability.
+
+<details>
+<summary><strong>Project tools &amp; more work</strong></summary>
+
+### Lancelio · [الدليل بالعربية](https://github.com/omarmohamed-909/Lancelio/blob/main/docs/README.ar.md)
 
 <p>
   <img height="34" align="middle" src="https://skillicons.dev/icons?i=ts,nextjs,express,mongodb&amp;theme=dark" alt="TypeScript, Next.js, Express, MongoDB" /> &nbsp; <img height="20" align="middle" src="https://img.shields.io/badge/Zod-32568E?style=flat-square&amp;logo=zod&amp;logoColor=white" alt="Zod" />
 </p>
 
-When a client accepts a proposal, Lancelio turns it into a project. Freelancers can share tasks, issue invoices and record partial payments. I tested what happens when two identical requests arrive at the same time. The system should issue one invoice with one number.
-
-[Source](https://github.com/omarmohamed-909/Lancelio) · [الدليل بالعربية](https://github.com/omarmohamed-909/Lancelio/blob/main/docs/README.ar.md) · [Invoice integration tests](https://github.com/omarmohamed-909/Lancelio/blob/main/apps/api/tests/invoices.integration.test.ts)
-
-### `02` [CHAOS ROOM](https://chaos-room-omar-909.vercel.app/) · أوضة الفوضى
+### CHAOS ROOM · أوضة الفوضى
 
 <p>
   <img height="34" align="middle" src="https://skillicons.dev/icons?i=ts,nextjs,tailwind,nodejs&amp;theme=dark" alt="TypeScript, Next.js, Tailwind CSS, Node.js" /> &nbsp; <img height="20" align="middle" src="https://img.shields.io/badge/Socket.IO-101116?style=flat-square&amp;logo=socketdotio&amp;logoColor=white" alt="Socket.IO" />
@@ -32,23 +38,13 @@ When a client accepts a proposal, Lancelio turns it into a project. Freelancers 
   <img height="20" align="middle" src="https://img.shields.io/badge/Phaser-7345A8?style=flat-square" alt="Phaser" />
 </p>
 
-In this browser game for 2–6 players, you vote on the next rule by moving your character. The server decides the outcome. If a player misses a round transition, the next **Socket.IO** update brings them back in sync.
-
-[Source](https://github.com/omarmohamed-909/ChessRoom) · [How the game stays in sync](https://github.com/omarmohamed-909/ChessRoom/blob/main/docs/PROTOCOL.md)
-
-### `03` [QNU](https://github.com/omarmohamed-909/university-resource-planner) · University scheduling
+### QNU · [Conflict detection tests](https://github.com/omarmohamed-909/university-resource-planner/blob/main/server/tests/conflictDetectionService.test.js)
 
 <p>
   <img height="34" align="middle" src="https://skillicons.dev/icons?i=js,react,vite,mongodb&amp;theme=dark" alt="JavaScript, React, Vite, MongoDB" /> &nbsp; <img height="20" align="middle" src="https://img.shields.io/badge/Zustand-624535?style=flat-square" alt="Zustand" />
   <img height="20" align="middle" src="https://img.shields.io/badge/i18next-08796E?style=flat-square&amp;logo=i18next&amp;logoColor=white" alt="i18next" />
   <img height="20" align="middle" src="https://img.shields.io/badge/Google%20OAuth-2364C4?style=flat-square&amp;logo=google&amp;logoColor=white" alt="Google OAuth" />
 </p>
-
-What happens when two classes need the same room? I used a genetic algorithm to score possible timetables, penalizing room clashes, double-booked instructors and rooms that are too small.
-
-[Scheduler](https://github.com/omarmohamed-909/university-resource-planner/blob/main/server/domain/services/GeneticScheduler.js) · [Conflict detection tests](https://github.com/omarmohamed-909/university-resource-planner/blob/main/server/tests/conflictDetectionService.test.js)
-
-## More projects
 
 **[Portfolio & CMS](https://github.com/omarmohamed-909/Portfolio)** · I publish projects and articles from a React dashboard without redeploying my site.
 
@@ -58,9 +54,11 @@ What happens when two classes need the same room? I used a genetic algorithm to 
 
 ![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-191F29?style=flat-square&logo=shadcnui&logoColor=white) ![Stripe](https://img.shields.io/badge/Stripe-574BD3?style=flat-square&logo=stripe&logoColor=white)
 
+</details>
+
 ## Computer science & tools
 
-I practice data structures and algorithms in **C++**. In QNU, I put those ideas to work by writing a timetable scheduler in JavaScript.
+I practice data structures and algorithms in **C++** and use JavaScript and TypeScript for my web projects.
 
 <p align="center">
   <strong>Programming &amp; environment</strong><br />
