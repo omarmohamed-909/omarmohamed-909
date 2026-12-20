@@ -1,4 +1,7 @@
-<img src="./assets/omar.png" width="100%" alt="Omar Mohamed · Full-stack developer and Computer Science student in Egypt" />
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/omar.png" />
+  <img src="./assets/omar.gif" width="100%" alt="Omar Mohamed · Full-stack Developer · Egypt" />
+</picture>
 
 <p align="center">
   <a href="https://www.omarombark.me/"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
