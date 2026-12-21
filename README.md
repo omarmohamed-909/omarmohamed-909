@@ -3,13 +3,18 @@
   <img src="./assets/omar.gif" width="100%" alt="Omar Mohamed · Full-stack Developer · Egypt" />
 </picture>
 
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 720px)" srcset="./assets/terminal-mobile.png" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/terminal.png" />
+  <source media="(max-width: 720px)" srcset="./assets/terminal-mobile.gif" />
+  <img src="./assets/terminal.gif" width="100%" alt="I build web apps in Arabic and English. I design interfaces with React and Next.js, write APIs with Node.js and Express, and use Socket.IO to keep players in sync." />
+</picture>
+
 <p align="center">
   <a href="https://www.omarombark.me/"><img src="./assets/portfolio.svg" width="31%" alt="Portfolio" /></a>
   <a href="mailto:omar.m.ombark@gmail.com"><img src="./assets/email.svg" width="31%" alt="Email me" /></a>
   <a href="https://github.com/omarmohamed-909?tab=repositories"><img src="./assets/repos.svg" width="31%" alt="Repositories" /></a>
 </p>
-
-I build web apps in **Arabic and English** with React, Next.js and Node.js. I care about how a button feels when you press it and what the server does if you press it twice.
 
 <picture>
   <source media="(max-width: 720px)" srcset="./assets/work-mobile.svg" />
