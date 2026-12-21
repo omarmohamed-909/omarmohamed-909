@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/omar.png" />
-  <img src="./assets/omar.gif" width="100%" alt="Omar Mohamed · Full-stack Developer · Egypt" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/omar-render.png" />
+  <img src="./assets/omar-render.gif" width="100%" alt="Omar Mohamed · Full-stack Developer · Egypt · scene.render(&quot;Computer Science&quot;)" />
 </picture>
 
 <picture>
@@ -17,8 +17,10 @@
 </p>
 
 <picture>
-  <source media="(max-width: 720px)" srcset="./assets/work-mobile.svg" />
-  <img src="./assets/work.svg" width="100%" alt="Selected work" />
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 720px)" srcset="./assets/work-circuit-mobile.png" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/work-circuit.png" />
+  <source media="(max-width: 720px)" srcset="./assets/work-circuit-mobile.gif" />
+  <img src="./assets/work-circuit.gif" width="100%" alt="Selected work" />
 </picture>
 
 <p align="center">
@@ -81,8 +83,10 @@
 </details>
 
 <picture>
-  <source media="(max-width: 720px)" srcset="./assets/stack-mobile.svg" />
-  <img src="./assets/stack.svg" width="100%" alt="Tech stack" />
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 720px)" srcset="./assets/stack-circuit-mobile.png" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/stack-circuit.png" />
+  <source media="(max-width: 720px)" srcset="./assets/stack-circuit-mobile.gif" />
+  <img src="./assets/stack-circuit.gif" width="100%" alt="Tech stack" />
 </picture>
 
 <picture>
