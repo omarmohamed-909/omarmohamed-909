@@ -21,11 +21,18 @@ I build web apps in **Arabic and English** with React, Next.js and Node.js. I ca
   <a href="https://chaos-room-omar-909.vercel.app/"><img src="./assets/chaos.svg" width="49%" alt="Play CHAOS ROOM, a multiplayer browser game" /></a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/omarmohamed-909/university-resource-planner"><img src="./assets/qnu.svg" width="49%" alt="Explore QNU, a university timetable and room planner" /></a>
+  <a href="https://www.omarombark.me/"><img src="./assets/cms.svg" width="49%" alt="Open my portfolio, powered by a custom content management system" /></a>
+</p>
+
 **[Lancelio](https://github.com/omarmohamed-909/Lancelio)** · Freelancers can turn an accepted proposal into a project and invoice the client. I [tested duplicate requests](https://github.com/omarmohamed-909/Lancelio/blob/main/apps/api/tests/invoices.integration.test.ts) to check that a double click creates just one invoice.
 
 **[CHAOS ROOM](https://github.com/omarmohamed-909/ChessRoom)** · In this game for 2–6 players, you vote by moving your character. The [network protocol](https://github.com/omarmohamed-909/ChessRoom/blob/main/docs/PROTOCOL.md) keeps players in sync across rounds.
 
 **[QNU](https://github.com/omarmohamed-909/university-resource-planner)** · I used a [genetic algorithm](https://github.com/omarmohamed-909/university-resource-planner/blob/main/server/domain/services/GeneticScheduler.js) to build university timetables around room capacity and instructor availability.
+
+**[Portfolio & CMS](https://github.com/omarmohamed-909/Portfolio)** · I publish projects and articles from a [React dashboard](https://github.com/omarmohamed-909/Portfolio/blob/main/admin.png) without redeploying my site.
 
 <details>
 <summary><strong>Screenshots, more projects &amp; documentation</strong></summary>
@@ -35,7 +42,6 @@ I build web apps in **Arabic and English** with React, Next.js and Node.js. I ca
   <a href="https://github.com/omarmohamed-909/ChessRoom/blob/main/docs/previews/skyfall-home-6c24970c.png"><img src="./assets/chaos.png" width="49%" alt="View the full CHAOS ROOM home screen" /></a>
 </p>
 
-- **[Portfolio & CMS](https://github.com/omarmohamed-909/Portfolio)** · I publish projects and articles through a React dashboard without redeploying my site.
 - **[E-learning platform](https://github.com/omarmohamed-909/LMS-Project)** · Students track progress and discuss lessons. Instructors manage courses and review sales.
 - **[Lancelio بالعربية](https://github.com/omarmohamed-909/Lancelio/blob/main/docs/README.ar.md)** · دليل إدارة العملاء والمشاريع والفواتير.
 - **[QNU tests](https://github.com/omarmohamed-909/university-resource-planner/blob/main/server/tests/conflictDetectionService.test.js)** · How the scheduler detects overlapping classes.
@@ -63,5 +69,15 @@ I build web apps in **Arabic and English** with React, Next.js and Node.js. I ca
 </details>
 
 I practice data structures and algorithms in **C++** and use JavaScript and TypeScript for my web projects.
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/footer.png" />
+  <img src="./assets/footer.gif" width="100%" alt="Let's build something together." />
+</picture>
+
+<p align="center">
+  <a href="https://www.omarombark.me/"><img src="./assets/portfolio.svg" width="31%" alt="Portfolio" /></a>
+  <a href="mailto:omar.m.ombark@gmail.com"><img src="./assets/email.svg" width="31%" alt="Email me" /></a>
+</p>
 
 <!-- Technology artwork: https://github.com/tandpfun/skill-icons · https://github.com/devicons/devicon · https://simpleicons.org/ via https://shields.io/ · https://github.com/phaserjs/template-vite -->
