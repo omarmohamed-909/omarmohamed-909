@@ -17,8 +17,8 @@ I build web apps in **Arabic and English** with React, Next.js and Node.js. I ca
 </picture>
 
 <p align="center">
-  <a href="https://www.lancelio.tech/"><img src="./assets/lancelio.png" width="49%" alt="Open Lancelio, a bilingual workspace for freelancers" /></a>
-  <a href="https://chaos-room-omar-909.vercel.app/"><img src="./assets/chaos.png" width="49%" alt="Play CHAOS ROOM, a multiplayer browser game" /></a>
+  <a href="https://www.lancelio.tech/"><img src="./assets/lancelio.svg" width="49%" alt="Open Lancelio, a bilingual workspace for freelancers" /></a>
+  <a href="https://chaos-room-omar-909.vercel.app/"><img src="./assets/chaos.svg" width="49%" alt="Play CHAOS ROOM, a multiplayer browser game" /></a>
 </p>
 
 **[Lancelio](https://github.com/omarmohamed-909/Lancelio)** · Freelancers can turn an accepted proposal into a project and invoice the client. I [tested duplicate requests](https://github.com/omarmohamed-909/Lancelio/blob/main/apps/api/tests/invoices.integration.test.ts) to check that a double click creates just one invoice.
@@ -28,7 +28,12 @@ I build web apps in **Arabic and English** with React, Next.js and Node.js. I ca
 **[QNU](https://github.com/omarmohamed-909/university-resource-planner)** · I used a [genetic algorithm](https://github.com/omarmohamed-909/university-resource-planner/blob/main/server/domain/services/GeneticScheduler.js) to build university timetables around room capacity and instructor availability.
 
 <details>
-<summary><strong>More projects &amp; documentation</strong></summary>
+<summary><strong>Screenshots, more projects &amp; documentation</strong></summary>
+
+<p align="center">
+  <a href="https://github.com/omarmohamed-909/Lancelio/blob/main/docs/media/workspace-en-dark.png"><img src="./assets/lancelio.png" width="49%" alt="View the full Lancelio dashboard screenshot" /></a>
+  <a href="https://github.com/omarmohamed-909/ChessRoom/blob/main/docs/previews/skyfall-home-6c24970c.png"><img src="./assets/chaos.png" width="49%" alt="View the full CHAOS ROOM home screen" /></a>
+</p>
 
 - **[Portfolio & CMS](https://github.com/omarmohamed-909/Portfolio)** · I publish projects and articles through a React dashboard without redeploying my site.
 - **[E-learning platform](https://github.com/omarmohamed-909/LMS-Project)** · Students track progress and discuss lessons. Instructors manage courses and review sales.
