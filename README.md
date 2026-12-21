@@ -33,19 +33,46 @@
 
 **[Lancelio](https://github.com/omarmohamed-909/Lancelio)** · Freelancers can turn an accepted proposal into a project and invoice the client. I [tested duplicate requests](https://github.com/omarmohamed-909/Lancelio/blob/main/apps/api/tests/invoices.integration.test.ts) to check that a double click creates just one invoice.
 
+<details>
+<summary>Watch Lancelio · From project progress to invoice balance</summary>
+
+<p align="center">
+  <a href="https://www.lancelio.tech/">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/lancelio-demo.png" />
+      <img src="./assets/lancelio-demo.gif" width="640" alt="Lancelio sample workspace showing Nawa Studio’s overview, project progress and partially paid invoice." />
+    </picture>
+  </a>
+</p>
+
+[Try Lancelio](https://www.lancelio.tech/) · [Full dashboard screenshot](https://github.com/omarmohamed-909/Lancelio/blob/main/docs/media/workspace-en-dark.png)
+
+</details>
+
 **[CHAOS ROOM](https://github.com/omarmohamed-909/ChessRoom)** · In this game for 2–6 players, you vote by moving your character. The [network protocol](https://github.com/omarmohamed-909/ChessRoom/blob/main/docs/PROTOCOL.md) keeps players in sync across rounds.
+
+<details>
+<summary>Watch CHAOS ROOM · A two-player round of Skyfall</summary>
+
+<p align="center">
+  <a href="https://chaos-room-omar-909.vercel.app/">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/chaos-demo.png" />
+      <img src="./assets/chaos-demo.gif" width="640" alt="Two players vote on which tiles fall first, dodge gaps in the Skyfall arena and see the round results." />
+    </picture>
+  </a>
+</p>
+
+[Play CHAOS ROOM](https://chaos-room-omar-909.vercel.app/) · [Home screen](https://github.com/omarmohamed-909/ChessRoom/blob/main/docs/previews/skyfall-home-6c24970c.png)
+
+</details>
 
 **[QNU](https://github.com/omarmohamed-909/university-resource-planner)** · I used a [genetic algorithm](https://github.com/omarmohamed-909/university-resource-planner/blob/main/server/domain/services/GeneticScheduler.js) to build university timetables around room capacity and instructor availability.
 
 **[Portfolio & CMS](https://github.com/omarmohamed-909/Portfolio)** · I publish projects and articles from a [React dashboard](https://github.com/omarmohamed-909/Portfolio/blob/main/admin.png) without redeploying my site.
 
 <details>
-<summary><strong>Screenshots, more projects &amp; documentation</strong></summary>
-
-<p align="center">
-  <a href="https://github.com/omarmohamed-909/Lancelio/blob/main/docs/media/workspace-en-dark.png"><img src="./assets/lancelio.png" width="49%" alt="View the full Lancelio dashboard screenshot" /></a>
-  <a href="https://github.com/omarmohamed-909/ChessRoom/blob/main/docs/previews/skyfall-home-6c24970c.png"><img src="./assets/chaos.png" width="49%" alt="View the full CHAOS ROOM home screen" /></a>
-</p>
+<summary><strong>More projects &amp; documentation</strong></summary>
 
 - **[E-learning platform](https://github.com/omarmohamed-909/LMS-Project)** · Students track progress and discuss lessons. Instructors manage courses and review sales.
 - **[Lancelio بالعربية](https://github.com/omarmohamed-909/Lancelio/blob/main/docs/README.ar.md)** · دليل إدارة العملاء والمشاريع والفواتير.
@@ -77,7 +104,7 @@ I practice data structures and algorithms in **C++** and use JavaScript and Type
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/footer.png" />
-  <img src="./assets/footer.gif" width="100%" alt="Let's build something together." />
+  <img src="./assets/footer.gif" width="100%" alt="OM 909 · Let's build something together." />
 </picture>
 
 <p align="center">
